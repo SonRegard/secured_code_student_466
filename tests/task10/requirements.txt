@@ -1,0 +1,2 @@
+# Пинната версия; проверявай редовно с: pip-audit -r requirements.txt
+flask==3.1.3
